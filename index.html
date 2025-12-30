@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>England Test Cricketer Guess</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Guess the England Test Cricketer</h1>
+      <p class="sub">Guess letters to reveal the first + last name. You have <strong>10 wickets</strong>.</p>
+    </header>
+
+    <section class="board">
+      <div id="nameBoard" class="name-board" aria-label="Name board"></div>
+      <div class="status">
+        <div>Wickets left: <span id="wicketsLeft">10</span></div>
+        <div>Guessed: <span id="guessedLetters">—</span></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <form id="guessForm" autocomplete="off">
+        <label for="letterInput">Guess a letter</label>
+        <div class="row">
+          <input id="letterInput" name="letter" type="text" inputmode="text" maxlength="1"
+                 placeholder="A-Z" aria-label="Letter guess" />
+          <button id="guessBtn" type="submit">Guess</button>
+        </div>
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="actions">
+        <button id="newGameBtn" type="button">New Game</button>
+        <button id="revealBtn" type="button" class="secondary">Reveal Answer</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Chomp Entertainment • 2026</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
